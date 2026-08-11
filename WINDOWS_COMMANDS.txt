@@ -1,0 +1,29 @@
+Travel Sentinel AI - Windows commands
+
+After extracting TravelSentinelAI.zip, open CMD inside the extracted folder.
+The correct folder must show these files:
+
+package.json
+App.tsx
+app.json
+eas.json
+src
+
+Use these commands:
+
+1) Go to folder, example:
+cd "%USERPROFILE%\OneDrive\Desktop\TravelSentinelAI"
+
+2) Install packages:
+npm install
+
+3) Add/check Mapbox token:
+notepad eas.json
+notepad .env
+
+4) Build updated Android APK:
+npx eas-cli@latest build -p android --profile preview --clear-cache
+
+5) Download APK from Expo link and install on Redmi 10.
+
+Do not run npm audit fix.
